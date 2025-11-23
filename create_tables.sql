@@ -1,0 +1,15 @@
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    email VARCHAR(255) UNIQUE,
+    name VARCHAR(100) NULL,
+    nickname VARCHAR(100) NULL,
+    password VARCHAR(255) NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE email_codes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    email VARCHAR(255),
+    code VARCHAR(10),
+    expires_at DATETIME,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

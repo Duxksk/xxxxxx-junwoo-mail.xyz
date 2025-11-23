@@ -1,0 +1,1 @@
+<html><body><h1>register form placeholder</h1></body></html>
